@@ -3,6 +3,8 @@
 M.S. Computer Science student at Arizona State University, based in Tempe, AZ.
 I build LLM agents with LangGraph and data pipelines with Snowflake, dbt, and Airflow.
 
+**Portfolio:** [rohitcvs.github.io](https://rohitcvs.github.io) · **LinkedIn:** [rohit-chintakindi](https://www.linkedin.com/in/rohit-chintakindi/)
+
 ### Featured projects
 
 **[Investment-Agent](https://github.com/Rohitcvs/Investment-Agent)**: Multi-agent stock analysis with LangGraph. Research and technical agents run in parallel, a writer drafts the report, and a critic sends it back for revision until it passes. Includes per-ticker memory and a Streamlit UI.
