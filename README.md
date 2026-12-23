@@ -9,7 +9,7 @@ I build data pipelines that check their own work (Airflow, Spark, dbt, Snowflake
 
 **[MLB Statcast Data Platform](https://github.com/Rohitcvs/mlb-statcast-platform)**: Every pitch of two MLB seasons (1.4M+) through Bronze/Silver/Gold layers, orchestrated by Airflow with retries and backfills, reconciled game by game against the source (0 of 4,859 games differ). dbt computes sabermetrics validated against Baseball Savant, data contracts and freshness checks guard every layer, and an Apache Iceberg lakehouse runs on AWS (S3, Glue, Athena) built with Terraform. Kafka + Spark Structured Streaming replays games with exactly-once results.
 
-**[Investment-Agent](https://github.com/Rohitcvs/Investment-Agent)**: Multi-agent stock analysis with LangGraph. Agents research a company and write a Buy/Hold/Sell report that a person approves before it's saved. Includes a client portfolio review (concentration, diversification and VaR against the client's risk tolerance, with grounded plain-English summaries), an MCP server so AI assistants can use it safely, market-risk analytics, guardrails, an evaluation gate and 217 tests in CI.
+**[Investment-Agent](https://github.com/Rohitcvs/Investment-Agent)**: Multi-agent stock analysis with LangGraph. Agents research a company and write a Buy/Hold/Sell report that a person approves before it's saved. It remembers each customer's approved reports (RAG with a Chroma vector database) and recalls related ones before writing. Includes a client portfolio review (concentration, diversification and VaR against the client's risk tolerance, with grounded plain-English summaries), an MCP server so AI assistants can use it safely, market-risk analytics, guardrails, an evaluation gate and 242 tests in CI.
 
 **[Chicago Crash Pipeline](https://github.com/Rohitcvs/Chicago-Crash-Pipeline)**: Go and Python services load 100K Chicago crash records through RabbitMQ into a Bronze/Silver/Gold lakehouse on S3-compatible storage, with write-audit-publish quality gates, Airflow scheduling, and an injury-risk model promoted through an MLflow registry gate.
 
@@ -23,7 +23,7 @@ I build data pipelines that check their own work (Airflow, Spark, dbt, Snowflake
 - **Data engineering:** Apache Airflow, Apache Spark (PySpark, Structured Streaming), Apache Kafka, RabbitMQ, dbt, Snowflake, Databricks, Apache Iceberg, DuckDB, Parquet / PyArrow
 - **Databases:** PostgreSQL, MySQL, MongoDB, SQLite
 - **Data analysis and visualization:** pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly, Altair, Jupyter, Power BI, Excel, Streamlit, Grafana
-- **Machine learning and AI:** scikit-learn, XGBoost, CatBoost, MLflow, LangGraph, LangChain, OpenAI API, MCP (Model Context Protocol)
+- **Machine learning and AI:** scikit-learn, XGBoost, CatBoost, MLflow, LangGraph, LangChain, OpenAI API, RAG, Chroma (vector database), MCP (Model Context Protocol)
 - **Cloud and infrastructure:** AWS (S3, Glue, Athena, IAM), Azure (Data Factory, Data Lake Storage Gen2, Databricks, Synapse, Key Vault, App Service), Terraform, Docker, S3-compatible object storage
 - **Data quality and APIs:** data contracts, write-audit-publish, dbt tests, OpenLineage + Marquez, pytest, FastAPI, Flask
 - **Engineering practices:** Git, GitHub Actions CI/CD, Dependabot, code review through pull requests
