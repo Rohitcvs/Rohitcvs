@@ -1,13 +1,17 @@
 ## Hi, I'm Rohit Chintakindi 👋
 
-M.S. Computer Science student at Arizona State University (graduating December 2026), based in Tempe, AZ, and open to full-time Data Engineer, AI Engineer, Data Scientist and Data Analyst roles.
-I build LLM agents with LangGraph and data pipelines with Snowflake, dbt, and Airflow.
+I finished my M.S. in Computer Science at Arizona State University in December 2026, and I'm open to full-time Data Engineer, AI Engineer, Data Scientist and Data Analyst roles (U.S. citizen, open to relocating).
+I build data pipelines that check their own work (Airflow, Spark, dbt, Snowflake, Databricks) and AI agents that are tested and grounded in real numbers (LangGraph, MCP).
 
-**Portfolio:** [rohitcvs.github.io](https://rohitcvs.github.io) · **LinkedIn:** [rohit-chintakindi](https://www.linkedin.com/in/rohit-chintakindi/) · **Resume:** [PDF](https://rohitcvs.github.io/Rohit_Chintakindi_Resume.pdf)
+**Portfolio:** [rohitcvs.github.io](https://rohitcvs.github.io) · **LinkedIn:** [rohit-chintakindi](https://www.linkedin.com/in/rohit-chintakindi/)
 
 ### Featured projects
 
-**[Investment-Agent](https://github.com/Rohitcvs/Investment-Agent)**: Multi-agent stock analysis with LangGraph. Research and technical agents run in parallel, a writer drafts a Buy/Hold/Sell report, and a critic sends it back for up to 3 revisions. A person approves each report before it's saved. Includes guardrails, an evaluation gate over 10 tickers, an audit log, a secured FastAPI service and 59 tests in CI.
+**[MLB Statcast Data Platform](https://github.com/Rohitcvs/mlb-statcast-platform)**: Every pitch of two MLB seasons (1.4M+) through Bronze/Silver/Gold layers, orchestrated by Airflow with retries and backfills, reconciled game by game against the source (0 of 4,859 games differ). dbt computes sabermetrics validated against Baseball Savant, data contracts and freshness checks guard every layer, and an Apache Iceberg lakehouse runs on AWS (S3, Glue, Athena) built with Terraform. Kafka + Spark Structured Streaming replays games with exactly-once results.
+
+**[Investment-Agent](https://github.com/Rohitcvs/Investment-Agent)**: Multi-agent stock analysis with LangGraph. Agents research a company and write a Buy/Hold/Sell report that a person approves before it's saved. Includes a client portfolio review (concentration, diversification and VaR against the client's risk tolerance, with grounded plain-English summaries), an MCP server so AI assistants can use it safely, market-risk analytics, guardrails, an evaluation gate and 217 tests in CI.
+
+**[Chicago Crash Pipeline](https://github.com/Rohitcvs/Chicago-Crash-Pipeline)**: Go and Python services load 100K Chicago crash records through RabbitMQ into a Bronze/Silver/Gold lakehouse on S3-compatible storage, with write-audit-publish quality gates, Airflow scheduling, and an injury-risk model promoted through an MLflow registry gate.
 
 **[Airbnb Snowflake + dbt pipeline](https://github.com/Rohitcvs/Airbnb_Snowflake_DBT_Data_Engineer_Project)**: Bronze/Silver/Gold medallion pipeline in Snowflake with dbt, using incremental models, Jinja macros, and SCD Type 2 snapshots.
 
@@ -15,8 +19,11 @@ I build LLM agents with LangGraph and data pipelines with Snowflake, dbt, and Ai
 
 ### Tools I work with
 
-- **LLM / AI:** LangGraph, LangChain, FastAPI, Streamlit
-- **Data engineering:** Snowflake, dbt, Apache Airflow, Databricks, PySpark
-- **Cloud:** Azure (Data Factory, Data Lake, Synapse)
-- **Languages and databases:** Python, SQL, PostgreSQL
-- **Other:** Docker, Power BI, Git
+- **Languages:** Python, SQL, Go
+- **Data engineering:** Apache Airflow, Apache Spark (PySpark, Structured Streaming), Apache Kafka, RabbitMQ, dbt, Snowflake, Databricks, Apache Iceberg, DuckDB, Parquet / PyArrow
+- **Databases:** PostgreSQL, MySQL, MongoDB, SQLite
+- **Data analysis and visualization:** pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly, Altair, Jupyter, Power BI, Excel, Streamlit, Grafana
+- **Machine learning and AI:** scikit-learn, XGBoost, CatBoost, MLflow, LangGraph, LangChain, OpenAI API, MCP (Model Context Protocol)
+- **Cloud and infrastructure:** AWS (S3, Glue, Athena, IAM), Azure (Data Factory, Data Lake Storage Gen2, Databricks, Synapse, Key Vault, App Service), Terraform, Docker, S3-compatible object storage
+- **Data quality and APIs:** data contracts, write-audit-publish, dbt tests, OpenLineage + Marquez, pytest, FastAPI, Flask
+- **Engineering practices:** Git, GitHub Actions CI/CD, Dependabot, code review through pull requests
