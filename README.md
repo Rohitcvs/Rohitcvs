@@ -17,15 +17,17 @@ I build data pipelines that check their own work (Airflow, Spark, dbt, Snowflake
 
 **[Airbnb Snowflake data pipeline](https://github.com/Rohitcvs/Airbnb_Snowflake_DBT_Data_Engineer_Project)**: An automated Snowflake pipeline. Snowpipe loads new files, a Stream and Task pick up only the new rows, and a Snowpark check quarantines bad ones with a reason (5 of 5 planted bad rows caught). dbt builds Bronze/Silver/Gold tables with late-row handling and SCD Type 2 history. Three roles limit access, and host names are masked from analysts.
 
+**[Customer Shopping Analysis](https://github.com/Rohitcvs/customer-trends-data-analysis-SQL-Python-PowerBI)**: 3,900 retail purchases analyzed in SQL, Python and Excel, then rebuilt as dbt models on BigQuery with 22 tests. Results match across MySQL, Power BI and BigQuery (12 of 12). Dashboards in Power BI and [Tableau](https://public.tableau.com/app/profile/rohit.chintakindi/viz/CustomerShoppingDashboard_17982636644140/CustomerShoppingDashboard).
+
 **[AdventureWorks Azure data engineering](https://github.com/Rohitcvs/Adventure-Works-Azure-Data-Engineering-Project)**: End-to-end Azure pipeline built with Data Factory, Data Lake, Databricks (PySpark), Synapse, and Power BI.
 
 ### Tools I work with
 
 - **Languages:** Python, SQL, Go
-- **Data engineering:** Apache Airflow, Apache Spark (PySpark, Structured Streaming), Apache Kafka, RabbitMQ, dbt, Snowflake (Snowpipe, Streams, Tasks, Snowpark), Databricks, Apache Iceberg, Delta Lake (delta-rs), DuckDB, Parquet / PyArrow
+- **Data engineering:** Apache Airflow, Apache Spark (PySpark, Structured Streaming), Apache Kafka, RabbitMQ, dbt, Snowflake (Snowpipe, Streams, Tasks, Snowpark), BigQuery, Databricks, Apache Iceberg, Delta Lake (delta-rs), DuckDB, Parquet / PyArrow
 - **Databases:** PostgreSQL, MySQL, MongoDB, SQLite
-- **Data analysis and visualization:** pandas, NumPy, SciPy, statsmodels (GEE / logistic regression), Matplotlib, Seaborn, Plotly, Altair, Jupyter, Power BI, Excel, Streamlit, Grafana
+- **Data analysis and visualization:** pandas, NumPy, SciPy, statsmodels (GEE / logistic regression), Matplotlib, Seaborn, Plotly, Altair, Jupyter, Power BI, Tableau, Excel, Streamlit, Grafana
 - **Machine learning and AI:** scikit-learn, XGBoost, CatBoost, MLflow, LangGraph, LangChain, OpenAI API, RAG, Chroma (vector database), MCP (Model Context Protocol)
-- **Cloud and infrastructure:** AWS (S3, Glue, Athena, IAM), Azure (Data Factory, Data Lake Storage Gen2, Databricks, Synapse, Key Vault, App Service), Terraform, Docker, S3-compatible object storage
+- **Cloud and infrastructure:** AWS (S3, Glue, Athena, IAM), Azure (Data Factory, Data Lake Storage Gen2, Databricks, Synapse, Key Vault, App Service), Google Cloud (BigQuery), Terraform, Docker, S3-compatible object storage
 - **Data quality and APIs:** data contracts, write-audit-publish, dbt tests, OpenLineage + Marquez, pytest, FastAPI, Flask
 - **Engineering practices:** Git, GitHub Actions CI/CD, Dependabot, code review through pull requests
