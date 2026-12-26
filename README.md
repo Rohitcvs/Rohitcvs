@@ -3,7 +3,7 @@
 I finished my M.S. in Computer Science at Arizona State University in December 2026, and I'm open to full-time Data Engineer, AI Engineer, Data Scientist and Data Analyst roles (U.S. citizen, open to relocating).
 I build data pipelines that check their own work (Airflow, Spark, dbt, Snowflake, Databricks) and AI agents that are tested and grounded in real numbers (LangGraph, MCP).
 
-**Portfolio:** [rohitcvs.github.io](https://rohitcvs.github.io) · **LinkedIn:** [rohit-chintakindi](https://www.linkedin.com/in/rohit-chintakindi/)
+**LinkedIn:** [rohit-chintakindi](https://www.linkedin.com/in/rohit-chintakindi/)
 
 ### Featured projects
 
